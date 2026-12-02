@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_LOCAL_NETWORK" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:usesCleartextTraffic="true"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Taqseem">
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.Taqseem.Green">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".LanguageActivity" />
+        <activity android:name=".Intro1Activity" />
+        <activity android:name=".Intro2Activity" />
+        <activity android:name=".Intro3Activity" />
+        <activity
+            android:name=".LoginActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".SignupActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".ForgotPasswordActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".JoinDriveActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".MyDrivesActivity" />
+        <activity
+            android:name=".NewDriveActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".NewDriveItemsActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".ItemSheetActivity"
+            android:theme="@style/Theme.Taqseem.Sheet"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".DriveReadyActivity" />
+        <activity
+            android:name=".VolunteerHomeActivity"
+            android:theme="@style/Theme.Taqseem.Header" />
+        <activity
+            android:name=".DashboardActivity"
+            android:theme="@style/Theme.Taqseem.Header" />
+        <activity android:name=".FamiliesActivity" />
+        <activity android:name=".SettingsActivity" />
+        <activity android:name=".VolunteersActivity" />
+        <activity android:name=".NotificationsActivity" />
+        <activity
+            android:name=".AnnouncementActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".SearchActivity"
+            android:windowSoftInputMode="stateVisible|adjustResize" />
+        <activity
+            android:name=".FiltersActivity"
+            android:theme="@style/Theme.Taqseem.Sheet" />
+        <activity
+            android:name=".HandoutActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ChooseItemsActivity" />
+        <activity
+            android:name=".AlreadyReceivedActivity"
+            android:theme="@style/Theme.Taqseem.Sheet"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".HandoverSavedActivity" />
+        <activity android:name=".SyncActivity" />
+        <activity android:name=".DuplicateActivity" />
+        <activity
+            android:name=".RegisterFamilyActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".RegisterNeedsActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".TokenIssuedActivity" />
+        <activity android:name=".FamilyDetailActivity" />
+
+        <service
+            android:name=".TaqseemMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+
+        <service
+            android:name="androidx.appcompat.app.AppLocalesMetadataHolderService"
+            android:enabled="false"
+            android:exported="false">
+            <meta-data
+                android:name="autoStoreLocales"
+                android:value="true" />
+        </service>
+    </application>
+
+</manifest>
